@@ -10,7 +10,7 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 * **Only delivered as desktop application**.  Modern computing has moved away from the desktop, with many applications accessed via web-browser or mobile.
 * **Technical debt**.  As track/data rendering and TMA interaction have matured, the relevant code has grown much larger than the original architecture expected.  The more complex areas of Debrief functionality should be refactored into independent modules (including the separation of content and presentation).
 * **Challenging to render background reference data**. Debrief plots some reference datasets (such as bathy).  But, supporting new formats is challenging, since the GeoTools rendering must be wrapped to render in Debrief.  Replacement of the Debrief rendering canvas with a capable existing component (LeafletJS/OpenLayers) should open up lots of new capabilities with minimal code.
-* **Struggles to leave maritime domain**.  From the start the focus has been on the maritime domain, resulting in difficulty to conduct land-based analysis.
+* **Constrained to maritime domain**.  From the start the focus has been on the maritime domain, resulting in difficulty to conduct land-based analysis.
 
 # High level requirements
 
