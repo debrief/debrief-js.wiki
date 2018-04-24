@@ -24,3 +24,7 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 * **2D or 3D presentation**
 
 # Data thoughts
+
+# Architecture thoughts
+* Consider use of microservices, to allow some functionality to be managed elsewhere
+* use of NodeJS may allow JS code to be run in browser, desktop or server
