@@ -22,7 +22,7 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 # UX/UI Thoughts
 * **Plot-centric**
 * **2D or 3D presentation**
-* *Maybe* allow logical presentation of data - in a tree, rather than on a map.
+* *Maybe* **allow logical presentation of data - in a tree or flowchart, rather than on a map. Entities could "glow" as they're updated. This could be useful for simulation visualisation.**
 
 # Data thoughts
 * Make data model extensible, so domains can independently add their own data
