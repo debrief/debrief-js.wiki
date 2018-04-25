@@ -17,14 +17,17 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 * **HTML/JS for multi-platform target**
 * **Low barrier to entry for new users**
 * **Deeply modular, to enable lightweight through to heavyweight composite applications**
-* *Maybe* **Remain agnostic to land or ocean**.
+* *Maybe* **Remain agnostic to land or ocean**.  *Maybe* **Include space coverage**.
 
 # UX/UI Thoughts
 * **Plot-centric**
 * **2D or 3D presentation**
+* *Maybe* allow logical presentation of data - in a tree, rather than on a map.
 
 # Data thoughts
+* Make data model extensible, so domains can independently add their own data
+* Follow existing protocols where possible (GeoJSON, WKT, etc)
 
 # Architecture thoughts
-* Consider use of microservices, to allow some functionality to be managed elsewhere
+* Consider use of microservices, to allow some functionality to be managed independently
 * use of NodeJS may allow JS code to be run in browser, desktop or server
