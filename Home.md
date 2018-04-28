@@ -18,6 +18,7 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 * **Low barrier to entry for new users**
 * **Deeply modular, to enable lightweight through to heavyweight composite applications**
 * *Maybe* **Remain agnostic to land or ocean**.  *Maybe* **Include space coverage**.
+* **Pluggable ecosystem (see below)**
 
 # UX/UI Thoughts
 * **Plot-centric**
@@ -27,7 +28,17 @@ In 2018, consideration is being invested in what a future version of Debrief cou
 # Data thoughts
 * Make data model extensible, so domains can independently add their own data
 * Follow existing protocols where possible (GeoJSON, WKT, etc)
+* Adopt JS units-of-measurement library, so all data travels with units
 
 # Architecture thoughts
 * Consider use of microservices, to allow some functionality to be managed independently
 * use of NodeJS may allow JS code to be run in browser, desktop or server
+
+# Pluggable ecosystem thoughts
+Pluggable components could include:
+* Plot renderers
+* Background layers
+* Viewer panels
+* Extended data types
+* Custom editors for specific data-types
+* Alternate versions of main components (plot/editor, outline, time-control)
